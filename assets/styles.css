@@ -1151,3 +1151,23 @@ details p { margin: 0.75rem 0 0; color: var(--slate-500); font-size: 0.95rem; }
   .footer-grid > div:first-child,
   .footer-grid > div:last-child { grid-column: span 2; }
 }
+
+/* ---------- Social links and latest offers ---------- */
+
+.social-row { display: flex; gap: 0.6rem; margin-top: 1rem; }
+.social-row a { width: 40px; height: 40px; border-radius: 999px; display: grid; place-items: center; background: rgb(255 255 255 / 0.08); color: #e2e8f0; }
+.social-row a:hover { background: var(--brand-500); color: #fff; }
+.social-row svg { width: 20px; height: 20px; }
+
+.offer-grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.offer-card { background: #fff; border: 1px solid var(--warm-200); border-radius: var(--radius-3xl); overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--shadow-sm); }
+.offer-card img, .offer-card-art { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.offer-card-art { display: grid; place-items: end start; padding: 1.5rem; background: linear-gradient(135deg, var(--brand-500), var(--accent-800)); color: #fff; font-weight: 800; font-size: 1.6rem; line-height: 1.15; }
+.offer-card-body { padding: 1.25rem 1.25rem 1.5rem; display: flex; flex-direction: column; gap: 0.35rem; flex: 1; }
+.offer-card-body h3 { margin: 0; font-size: 1.1rem; }
+.offer-card-body p { margin: 0; }
+.offer-card-body .btn { margin-top: auto; align-self: flex-start; }
+.offer-card-body .muted { margin-bottom: 0.5rem; }
+.offer-price { display: inline-block; align-self: flex-start; background: var(--brand-100); color: var(--accent-800); font-weight: 700; padding: 0.15rem 0.75rem; border-radius: 999px; }
+.offer-meta { font-size: 0.85rem; color: var(--slate-500); margin-bottom: 0.75rem !important; }
+.offers-follow { margin-top: 1.75rem; text-align: center; }

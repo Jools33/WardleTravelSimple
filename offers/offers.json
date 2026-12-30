@@ -1,0 +1,41 @@
+{
+  "updated": "2026-12-30T11:40:39.353Z",
+  "offers": [
+    {
+      "id": "seed-easyjet",
+      "supplier": "easyJet holidays",
+      "title": "Save up to £500 on easyJet holidays",
+      "headline": "Save up to £500",
+      "price_from": "up to £500 off",
+      "summary": "Save up to £500 on easyJet holidays and up to £300 on city breaks, minimum spend applies.",
+      "book_by": "2027-03-02",
+      "travel_dates": "Holidays until 31 October 2028",
+      "image": "offers/img/seed-easyjet.jpg",
+      "facebook_url": null
+    },
+    {
+      "id": "seed-tui",
+      "supplier": "TUI",
+      "title": "TUI Big Smile Sale",
+      "headline": "The Big Smile Sale",
+      "price_from": "up to £300 off",
+      "summary": "Up to £300 off new TUI beach holidays departing from May 2027.",
+      "book_by": "2027-02-01",
+      "travel_dates": "1 May 2027 to 31 October 2028",
+      "image": "offers/img/seed-tui.jpg",
+      "facebook_url": null
+    },
+    {
+      "id": "seed-riviera",
+      "supplier": "Riviera Travel",
+      "title": "10% off every Riviera Travel holiday",
+      "headline": "10% off every holiday",
+      "price_from": "10% off",
+      "summary": "Save 10% on every Riviera Travel holiday in 2027, 2028 and 2029.",
+      "book_by": "2027-03-02",
+      "travel_dates": "2027, 2028 and 2029 departures",
+      "image": "offers/img/seed-riviera.jpg",
+      "facebook_url": null
+    }
+  ]
+}

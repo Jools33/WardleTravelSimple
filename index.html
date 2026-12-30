@@ -9,8 +9,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="assets/styles.css?v=2" />
-    <script src="assets/site.js?v=2"></script>
+    <link rel="stylesheet" href="assets/styles.css?v=3" />
+    <script src="assets/site.js?v=3"></script>
   </head>
   <body>
     <div id="gate"></div>
@@ -54,6 +54,18 @@
           </div>
         </section>
 
+        <!-- Latest offers (filled from offers/offers.json by the Offer Studio) -->
+        <section class="section section-white" id="offers" data-offers="#message" hidden>
+          <div class="container">
+            <div class="section-head">
+              <span class="kicker">Latest offers</span>
+              <h2>Our latest holiday offers</h2>
+              <p>Fresh deals from the tour operators we work with. Ask us and we'll check prices and availability for you.</p>
+            </div>
+            <div class="offer-grid" data-offer-grid></div>
+            <p class="offers-follow"><a class="btn btn-accent" data-follow href="#" target="_blank" rel="noopener">Follow us on Facebook for new offers</a></p>
+          </div>
+        </section>
         <!-- How it works -->
         <section class="section">
           <div class="container">
