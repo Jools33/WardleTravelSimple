@@ -1,0 +1,483 @@
+{
+  "about": "Free-to-use photos for Wardle Travel. Reuse them for site headers and post backgrounds. Add new photos here with a descriptive file name and tags.",
+  "images": [
+    {
+      "file": "plane-wing-clouds.jpg",
+      "title": "Plane wing above sunlit clouds",
+      "tags": [
+        "flights",
+        "plane",
+        "travel",
+        "general"
+      ],
+      "source": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "plane-wing-pink-sky.jpg",
+      "title": "Plane wing over a pink sunset sky",
+      "tags": [
+        "flights",
+        "plane",
+        "long haul",
+        "general"
+      ],
+      "source": "https://images.unsplash.com/photo-1517479149777-5f3b1511d5ad",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "airport-departure-lounge.jpg",
+      "title": "Traveller relaxing in a departure lounge",
+      "tags": [
+        "airport",
+        "flights",
+        "deposit",
+        "general"
+      ],
+      "source": "https://images.unsplash.com/photo-1530521954074-e64f6810b32d",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "traveller-suitcase-sunset.jpg",
+      "title": "Traveller with a suitcase at sunset",
+      "tags": [
+        "travel",
+        "general",
+        "solo",
+        "touring"
+      ],
+      "source": "https://images.unsplash.com/photo-1473625247510-8ceb1760943f",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "travel-planning-map.jpg",
+      "title": "Map, notebook and camera for trip planning",
+      "tags": [
+        "planning",
+        "general",
+        "touring",
+        "brochure"
+      ],
+      "source": "https://images.unsplash.com/photo-1488646953014-85cb44e25828",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "palm-trees-sky.jpg",
+      "title": "Palm trees against a blue sky",
+      "tags": [
+        "beach",
+        "tropical",
+        "summer",
+        "caribbean"
+      ],
+      "source": "https://images.unsplash.com/photo-1454391304352-2bf4678b1a7a",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "beach-sunrise-waves.jpg",
+      "title": "Golden beach with gentle waves at sunrise",
+      "tags": [
+        "beach",
+        "summer",
+        "sun",
+        "package holiday"
+      ],
+      "source": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "beach-palm-umbrella.jpg",
+      "title": "White sand beach with a palm tree and parasol",
+      "tags": [
+        "beach",
+        "summer",
+        "caribbean",
+        "all inclusive"
+      ],
+      "source": "https://images.unsplash.com/photo-1519046904884-53103b34b206",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "beach-aerial-boats.jpg",
+      "title": "Aerial view of turquoise water and boats",
+      "tags": [
+        "beach",
+        "mediterranean",
+        "greece",
+        "summer"
+      ],
+      "source": "https://images.unsplash.com/photo-1506929562872-bb421503ef21",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "coastal-cove.jpg",
+      "title": "Turquoise cove with cliffs and pine trees",
+      "tags": [
+        "beach",
+        "mediterranean",
+        "coast",
+        "spain",
+        "portugal"
+      ],
+      "source": "https://images.unsplash.com/photo-1510414842594-a61c69b5ae57",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "tropical-island-resort.jpg",
+      "title": "Beach bar on a tropical island",
+      "tags": [
+        "tropical",
+        "beach",
+        "long haul",
+        "caribbean",
+        "indian ocean"
+      ],
+      "source": "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "maldives-overwater-villas.jpg",
+      "title": "Overwater villas in the Maldives",
+      "tags": [
+        "maldives",
+        "luxury",
+        "honeymoon",
+        "long haul",
+        "beach"
+      ],
+      "source": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "infinity-pool-sea.jpg",
+      "title": "Resort infinity pool overlooking the sea",
+      "tags": [
+        "resort",
+        "pool",
+        "all inclusive",
+        "summer",
+        "family"
+      ],
+      "source": "https://images.unsplash.com/photo-1540541338287-41700207dee6",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "resort-pool-tropical.jpg",
+      "title": "Tropical resort pool with mountains",
+      "tags": [
+        "resort",
+        "pool",
+        "long haul",
+        "thailand",
+        "asia"
+      ],
+      "source": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "hotel-pool-sunset.jpg",
+      "title": "Hotel pool and loungers at sunset",
+      "tags": [
+        "hotel",
+        "pool",
+        "resort",
+        "villa",
+        "luxury"
+      ],
+      "source": "https://images.unsplash.com/photo-1566073771259-6a8506099945",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "santorini-village.jpg",
+      "title": "Whitewashed Santorini village at dusk",
+      "tags": [
+        "greece",
+        "islands",
+        "mediterranean",
+        "summer"
+      ],
+      "source": "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "santorini-sea-view.jpg",
+      "title": "Greek island steps and sea view",
+      "tags": [
+        "greece",
+        "islands",
+        "mediterranean",
+        "cruise"
+      ],
+      "source": "https://images.unsplash.com/photo-1533105079780-92b9be482077",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "santorini-night.jpg",
+      "title": "Santorini lights at night",
+      "tags": [
+        "greece",
+        "islands",
+        "romance",
+        "mediterranean"
+      ],
+      "source": "https://images.unsplash.com/photo-1580502304784-8985b7eb7260",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "cruise-ships-port.jpg",
+      "title": "Cruise ships docked in a Caribbean port",
+      "tags": [
+        "cruise",
+        "ocean cruise",
+        "caribbean",
+        "ship"
+      ],
+      "source": "https://images.unsplash.com/photo-1548574505-5e239809ee19",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "scuba-diving-reef.jpg",
+      "title": "Diver with a shoal of fish on a reef",
+      "tags": [
+        "diving",
+        "ocean",
+        "red sea",
+        "adventure",
+        "tropical"
+      ],
+      "source": "https://images.unsplash.com/photo-1544551763-46a013bb70d5",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "thailand-lagoon.jpg",
+      "title": "Limestone cliffs and turquoise lagoon",
+      "tags": [
+        "thailand",
+        "asia",
+        "long haul",
+        "beach",
+        "adventure"
+      ],
+      "source": "https://images.unsplash.com/photo-1589394815804-964ed0be2eb5",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "thailand-longtail-boats.jpg",
+      "title": "Longtail boats between jungle cliffs",
+      "tags": [
+        "thailand",
+        "asia",
+        "long haul",
+        "adventure"
+      ],
+      "source": "https://images.unsplash.com/photo-1504214208698-ea1916a2195a",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "vietnam-halong-bay.jpg",
+      "title": "Boats among islands in Ha Long Bay",
+      "tags": [
+        "vietnam",
+        "asia",
+        "mekong",
+        "touring",
+        "river cruise"
+      ],
+      "source": "https://images.unsplash.com/photo-1528127269322-539801943592",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "safari-sunset.jpg",
+      "title": "Safari jeep in the savannah at sunset",
+      "tags": [
+        "safari",
+        "africa",
+        "south africa",
+        "kenya",
+        "touring"
+      ],
+      "source": "https://images.unsplash.com/photo-1516426122078-c23e76319801",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "northern-lights.jpg",
+      "title": "Northern lights over snow",
+      "tags": [
+        "northern lights",
+        "iceland",
+        "norway",
+        "lapland",
+        "winter",
+        "expedition"
+      ],
+      "source": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "alpine-lake-turquoise.jpg",
+      "title": "Rowing boat on a turquoise alpine lake",
+      "tags": [
+        "lakes",
+        "mountains",
+        "italy",
+        "switzerland",
+        "austria",
+        "touring"
+      ],
+      "source": "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "lake-boat-dolomites.jpg",
+      "title": "Wooden boat on a lake below the Dolomites",
+      "tags": [
+        "lakes",
+        "mountains",
+        "italy",
+        "touring",
+        "escorted tour"
+      ],
+      "source": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "german-old-town.jpg",
+      "title": "Half-timbered old town street in Germany",
+      "tags": [
+        "germany",
+        "river cruise",
+        "rhine",
+        "danube",
+        "christmas markets",
+        "europe"
+      ],
+      "source": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "amsterdam-canal.jpg",
+      "title": "Amsterdam canal on a sunny day",
+      "tags": [
+        "amsterdam",
+        "netherlands",
+        "city break",
+        "river cruise",
+        "rhine"
+      ],
+      "source": "https://images.unsplash.com/photo-1534351590666-13e3e96b5017",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "paris-eiffel-tower.jpg",
+      "title": "Eiffel Tower and the Seine at dusk",
+      "tags": [
+        "paris",
+        "france",
+        "city break",
+        "seine",
+        "disneyland paris"
+      ],
+      "source": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "paris-rooftops-seine.jpg",
+      "title": "Paris rooftops and a bridge over the Seine",
+      "tags": [
+        "paris",
+        "france",
+        "city break",
+        "river cruise",
+        "seine"
+      ],
+      "source": "https://images.unsplash.com/photo-1503917988258-f87a78e3c995",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "rome-colosseum.jpg",
+      "title": "The Colosseum in Rome under blue sky",
+      "tags": [
+        "rome",
+        "italy",
+        "city break",
+        "touring"
+      ],
+      "source": "https://images.unsplash.com/photo-1515542622106-78bda8ba0e5b",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "venice-rialto.jpg",
+      "title": "Rialto Bridge on the Grand Canal, Venice",
+      "tags": [
+        "venice",
+        "italy",
+        "city break",
+        "cruise",
+        "touring"
+      ],
+      "source": "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "madrid-city-sunset.jpg",
+      "title": "Madrid city centre at sunset",
+      "tags": [
+        "madrid",
+        "spain",
+        "city break"
+      ],
+      "source": "https://images.unsplash.com/photo-1539037116277-4db20889f2d4",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "london-big-ben.jpg",
+      "title": "Big Ben and Westminster Bridge",
+      "tags": [
+        "london",
+        "uk",
+        "city break",
+        "theatre",
+        "uk breaks"
+      ],
+      "source": "https://images.unsplash.com/photo-1505761671935-60b3a7427bad",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "new-york-times-square.jpg",
+      "title": "Times Square, New York",
+      "tags": [
+        "new york",
+        "usa",
+        "city break",
+        "long haul"
+      ],
+      "source": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "dubai-skyline.jpg",
+      "title": "Dubai skyline at sunset",
+      "tags": [
+        "dubai",
+        "middle east",
+        "long haul",
+        "city break",
+        "winter sun"
+      ],
+      "source": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    },
+    {
+      "file": "desert-road-usa.jpg",
+      "title": "Open road through red canyons",
+      "tags": [
+        "usa",
+        "road trip",
+        "fly drive",
+        "touring"
+      ],
+      "source": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
+      "licence": "Unsplash Licence (free to use, including commercially; credit not required)"
+    }
+  ]
+}
