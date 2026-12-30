@@ -158,6 +158,7 @@ function renderFooter() {
             <a href="index.html" class="logo">${logoHtml()}</a>
             <p>Your local, family-owned independent travel agency. Call, message or pop in and talk to a real person. Placeholder text: sells on behalf of an ABTA member (details to be confirmed).</p>
             <div class="trust-row"><span>ABTA</span><span>ATOL</span></div>
+            ${socialHtml()}
           </div>
           <div>
             <h4>Wardle Travel</h4>
@@ -415,3 +416,71 @@ document.addEventListener("DOMContentLoaded", () => {
 
 // Decide lock state as early as possible so content never flashes.
 if (isUnlocked()) document.documentElement.classList.remove("locked");
+
+// ---------- Social links and latest offers ----------
+
+// Placeholder links until the real Facebook and Instagram pages are confirmed.
+const SOCIAL = {
+  facebook: "https://www.facebook.com/",
+  instagram: "https://www.instagram.com/",
+};
+
+const SOCIAL_ICONS = {
+  facebook:
+    '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21h3z"/></svg>',
+  instagram:
+    '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM21 8.1c-.1-1.6-.4-3-1.6-4.1S16.9 2.6 15.3 2.5c-1.7-.1-5-.1-6.6 0-1.6.1-3 .4-4.1 1.6S3.1 6.5 3 8.1c-.1 1.7-.1 6.1 0 7.8.1 1.6.4 3 1.6 4.1s2.5 1.5 4.1 1.6c1.7.1 5 .1 6.6 0 1.6-.1 3-.4 4.1-1.6s1.5-2.5 1.6-4.1c.1-1.7.1-6.1 0-7.8zm-2.1 9.6a3.1 3.1 0 0 1-1.7 1.7c-1.2.5-4.1.4-5.2.4s-4 .1-5.2-.4a3.1 3.1 0 0 1-1.7-1.7c-.5-1.2-.4-4.1-.4-5.7s-.1-4.5.4-5.7a3.1 3.1 0 0 1 1.7-1.7c1.2-.5 4.1-.4 5.2-.4s4-.1 5.2.4a3.1 3.1 0 0 1 1.7 1.7c.5 1.2.4 4.1.4 5.7s.1 4.5-.4 5.7z"/></svg>',
+};
+
+function socialHtml() {
+  return `<div class="social-row">${Object.entries(SOCIAL)
+    .filter(([, url]) => url)
+    .map(
+      ([name, url]) =>
+        `<a href="${url}" target="_blank" rel="noopener" aria-label="Wardle Travel on ${name[0].toUpperCase() + name.slice(1)}">${SOCIAL_ICONS[name]}</a>`,
+    )
+    .join("")}</div>`;
+}
+
+const escapeHtml = (s) =>
+  String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+
+// Offers are published from the Wardle Offer Studio, which keeps
+// offers/offers.json up to date. The section stays hidden when it's empty.
+async function renderOffers() {
+  const section = document.querySelector("[data-offers]");
+  if (!section) return;
+  let data;
+  try {
+    const res = await fetch("offers/offers.json", { cache: "no-cache" });
+    if (!res.ok) return;
+    data = await res.json();
+  } catch {
+    return;
+  }
+  const today = new Date().toISOString().slice(0, 10);
+  const offers = (data.offers || []).filter((o) => !o.book_by || o.book_by >= today).slice(0, 6);
+  if (!offers.length) return;
+  const ask = section.dataset.offers || "contact.html";
+  const date = (iso) => new Date(iso + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "long" });
+  section.querySelector("[data-offer-grid]").innerHTML = offers
+    .map(
+      (o) => `<article class="offer-card">
+        ${o.image ? `<img src="${escapeHtml(o.image)}" alt="" loading="lazy">` : `<div class="offer-card-art"><span>${escapeHtml(o.headline || o.title)}</span></div>`}
+        <div class="offer-card-body">
+          <span class="kicker">${escapeHtml(o.supplier)}</span>
+          <h3>${escapeHtml(o.title)}</h3>
+          ${o.price_from ? `<p class="offer-price">${escapeHtml(o.price_from)}</p>` : ""}
+          <p class="muted">${escapeHtml(o.summary)}</p>
+          <p class="offer-meta">${o.book_by ? `Book by ${date(o.book_by)}` : ""}${o.book_by && o.travel_dates ? " · " : ""}${escapeHtml(o.travel_dates || "")}</p>
+          <a class="btn btn-accent" href="${ask}">Ask us about this</a>
+        </div>
+      </article>`,
+    )
+    .join("");
+  const follow = section.querySelector("[data-follow]");
+  if (follow) follow.href = SOCIAL.facebook;
+  section.hidden = false;
+}
+
+document.addEventListener("DOMContentLoaded", renderOffers);
